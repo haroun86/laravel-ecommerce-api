@@ -1,3 +1,42 @@
+# laravel-ecommerce-api - Advanced E-Commerce RESTful API
+
+A robust, secure, and highly optimized E-Commerce RESTful API built with **Laravel**, **MySQL**, and **Laravel Sanctum**. This project features a secure checkout system protected against race conditions, a complete Role-Based Access Control (RBAC) system, and an analytical Admin Dashboard.
+
+## 🚀 Key Features
+
+* **Advanced Checkout System:** Built with MySQL database transactions and pessimistic locking (`lockForUpdate`) to prevent race conditions during concurrent stock updates.
+* **Authentication & Security:** Secure user authentication (Register, Login, Logout) powered by Laravel Sanctum with token-based authorization.
+* **Role-Based Access Control (RBAC):** Strict separation between `customer` actions and `admin` management capabilities using custom Middleware.
+* **Admin Dashboard & Analytics:** High-performance database aggregation queries (Eager Loading initialized to eliminate $N+1$ problems) providing monthly revenue reports, low-stock alerts, and top-selling products.
+* **Automated Testing:** Fully covered by feature tests using an isolated MySQL testing environment for database integrity.
+* **Postman Integration:** Ready-to-import Postman collections generated automatically for smooth API testing.
+
+---
+
+## 🛠️ Tech Stack & Design Patterns
+
+* **Framework:** Laravel 11/12
+* **Database:** MySQL (Structured with cascading deletes and efficient indexing)
+* **Authentication:** Laravel Sanctum (Bearer Tokens)
+* **Patterns Used:** Repository/Controller Pattern, Database Transactions, Pessimistic Locking.
+
+---
+
+## 💻 Database Architecture Overview
+
+The system architecture manages relations cleanly across Users, Categories, Products, and Orders:
+
+
+
+---
+
+## 🔧 Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/HagaHelwaWeb.git](https://github.com/YOUR_USERNAME/HagaHelwaWeb.git)
+   cd HagaHelwaWeb
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
